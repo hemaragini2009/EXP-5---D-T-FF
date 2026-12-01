@@ -15,10 +15,13 @@ Q(next) = T ⊕ Q   (Q(next) = Q if T = 0, Q(next) = Q' if T = 1)
 <img width="625" height="50" alt="image" src="https://github.com/user-attachments/assets/65034a51-5642-46ac-940a-f7ee975cea9c" />
 
 ## Design / RTL Program
+<img width="1600" height="900" alt="edited_WhatsApp_Image_2026-12-01_at_14 27 25" src="https://github.com/user-attachments/assets/176b1dc0-fe81-40c2-91d7-4306f04c3a1b" />
+
 
 ## Testbench Program
 
 
+<img width="1600" height="900" alt="edited_WhatsApp_Image_2026-12-01_at_14 27 43_(1)" src="https://github.com/user-attachments/assets/b1826a09-d7f5-4a0e-9c1b-b3fa74f71286" />
 
 ## Truth Table
 
